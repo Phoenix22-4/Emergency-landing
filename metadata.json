@@ -1,0 +1,5 @@
+{
+  "name": "Lander Mission Control",
+  "description": "High-precision aerospace dashboard for an autonomous planetary lander prototype, featuring live telemetry and flight status monitoring.",
+  "requestFramePermissions": []
+}
